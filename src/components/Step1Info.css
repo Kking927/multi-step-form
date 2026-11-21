@@ -2,11 +2,11 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    margin-bottom: 0.25rem;
+    margin-block-end: var(--space-1);
 }
 
 .form__error {
     color: var(--red-500);
-    font-size: 0.8125rem;
+    font-size: var(--fs-label);
     font-weight: bold;
 }

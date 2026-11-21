@@ -134,7 +134,7 @@ function App() {
               </>
             )}
 
-            {/* Navigation Footer moved INSIDE the form */}
+            {/* Navigation Footer */}
             {!isSubmitted && (
               <nav className="form__nav">
                 <button

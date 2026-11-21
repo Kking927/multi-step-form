@@ -6,27 +6,27 @@
 
 /* Header styling */
 .step__header {
-    margin-bottom: 2rem;
+    margin-block-end: var(--space-8);
 }
 
 .step__title {
     color: var(--blue-950);
-    font-size: 1.5rem;
+    font-size: var(--fs-title);
     font-weight: var(--fw-bold);
-    margin: 0 0 0.5rem 0;
+    margin: 0 0 var(--space-2) 0;
 }
 
 .step__subtitle {
     color: var(--grey-500);
-    font-size: 0.9375rem;
+    font-size: var(--fs-desc);
     margin: 0;
 }
 
 /* Main summary background box */
 .summary__card {
     background-color: var(--blue-50);
-    border-radius: 0.5rem;
-    padding: 1.25rem 1.5rem;
+    border-radius: var(--radius-button);
+    padding: var(--space-5) var(--space-6);
 }
 
 /* Plan row details */
@@ -40,8 +40,7 @@
     display: block;
     color: var(--blue-950);
     font-weight: var(--fw-bold);
-    font-size: 1rem;
-    margin-bottom: 0.25rem;
+    margin-bottom: var(--space-1);
 }
 
 /* Change button link */
@@ -50,7 +49,7 @@
     border: none;
     padding: 0;
     color: var(--grey-500);
-    font-size: 0.875rem;
+    font-size: var(--fs-label);
     text-decoration: underline;
     cursor: pointer;
     font-family: inherit;
@@ -64,14 +63,13 @@
 .summary__plan-price {
     color: var(--blue-950);
     font-weight: var(--fw-bold);
-    font-size: 1rem;
 }
 
 /* Divider line between plan and add-ons */
 .summary__divider {
     border: none;
     border-top: 1px solid var(--purple-200);
-    margin: 1.25rem 0;
+    margin: var(--space-5) 0;
 }
 
 /* Add-ons list container */
@@ -89,12 +87,12 @@
 
 .summary__addon-name {
     color: var(--grey-500);
-    font-size: 0.875rem;
+    font-size: var(--fs-label);
 }
 
 .summary__addon-price {
     color: var(--blue-950);
-    font-size: 0.875rem;
+    font-size: var(--fs-label);
 }
 
 /* Grand total row */
@@ -102,16 +100,16 @@
     display: flex;
     justify-content: space-between;
     align-items: center;
-    padding: 1.5rem 1.5rem 0 1.5rem;
+    padding: var(--space-6) var(--space-6) 0;
 }
 
 .summary__total-label {
     color: var(--grey-500);
-    font-size: 0.875rem;
+    font-size: var(--fs-label);
 }
 
 .summary__total-price {
     color: var(--purple-600);
-    font-size: 1.25rem;
+    font-size: var(--fs-total);
     font-weight: var(--fw-bold);
 }

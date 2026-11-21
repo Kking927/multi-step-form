@@ -1,31 +1,28 @@
-/* Container for the entire Step 3 view */
 .addons__container {
     display: flex;
     flex-direction: column;
-    gap: 1.5rem;
+    gap: var(--space-6);
 }
 
-/* List container holding the add-on cards */
 .addons__list {
     display: flex;
     flex-direction: column;
-    gap: 1rem;
+    gap: var(--space-4);
 }
 
-/* Individual add-on interactive card */
 .addon__card {
     display: flex;
     align-items: center;
-    padding: 1rem 1.25rem;
+    padding: var(--space-4) var(--space-5);
     border: 1px solid var(--purple-200);
-    border-radius: 8px;
+    border-radius: var(--radius-button);
     cursor: pointer;
     background-color: var(--white);
     transition: border-color 0.2s ease, background-color 0.2s ease;
 }
 
 .addon__card:last-child {
-    margin-bottom: 0;
+    margin-block-end: 0;
 }
 
 /* Hover state for feedback */
@@ -46,32 +43,29 @@
     height: 1.25rem;
     accent-color: var(--purple-600);
     cursor: pointer;
-    margin-right: 1.25rem;
+    margin-inline-end: var(--space-5);
 }
 
 /* Information layout (Title + Description) */
 .addon__info {
     display: flex;
     flex-direction: column;
-    gap: 0.25rem;
-    flex-grow: 1; /* Pushes the price to the far right */
+    gap: var(--space-1);
+    flex-grow: 1;
 }
 
 /* Add-on title */
-.addon__title {
-    font-size: 1rem;
-    font-weight: 500;
+.addon__name {
     color: var(--blue-950);
 }
 
 /* Add-on description */
 .addon__desc {
-    font-size: 0.875rem;
-    color: var(--grey-500);
+    font-size: var(--fs-desc);
 }
 
 /* Pricing tag on the right */
 .addon__price {
-    font-size: 0.875rem;
+    font-size: var(--fs-desc);
     color: var(--purple-600);
 }

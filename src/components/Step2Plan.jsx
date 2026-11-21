@@ -55,11 +55,14 @@ function Step2Plan({ formData, setFormData }) {
                                 className="plan__icon"
                             />
 
-                            <div className="plan__name">{p.name}</div>
-                            <div className="plan__price">{price}</div>
-                            {formData.billing === 'yearly' && (
-                                <div className="plan__freebie">2 months free</div>
-                            )}
+                            {/* Wrapped text elements so they stack vertically */}
+                            <div className="plan__info">
+                                <div className="plan__name">{p.name}</div>
+                                <div className="plan__price">{price}</div>
+                                {formData.billing === 'yearly' && (
+                                    <div className="plan__freebie">2 months free</div>
+                                )}
+                            </div>
                         </div>
                     );
                 })}
