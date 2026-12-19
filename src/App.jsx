@@ -106,7 +106,8 @@ function App() {
 
         {/* Main Form Content Card */}
         <section className="app__content">
-          <form className="app__form" onSubmit={handleNext}>
+          <div className="app__card-wrapper">
+          <form id="multi-step-form" className="app__form" onSubmit={handleNext}>
             {isSubmitted ? (
               <ThankYou />
             ) : (
@@ -133,27 +134,29 @@ function App() {
                 )}
               </>
             )}
-
-            {/* Navigation Footer */}
-            {!isSubmitted && (
-              <nav className="form__nav">
-                <button
-                  type="button"
-                  className="form__btn form__btn--back"
-                  onClick={handleBack}
-                  style={{ visibility: currentStep === 1 ? 'hidden' : 'visible' }}
-                >
-                  Go Back
-                </button>
-                <button
-                  type="submit"
-                  className="form__btn form__btn--next"
-                >
-                  {currentStep === 4 ? 'Confirm' : 'Next Step'}
-                </button>
-              </nav>
-            )}
           </form>
+          </div>
+
+          {/* Navigation Footer */}
+          {!isSubmitted && (
+            <nav className="form__nav" aria-label="Form step navigation">
+              <button
+                type="button"
+                className="form__btn form__btn--back"
+                onClick={handleBack}
+                style={{ visibility: currentStep === 1 ? 'hidden' : 'visible' }}
+              >
+                Go Back
+              </button>
+              <button
+                type="submit"
+                form="multi-step-form"
+                className="form__btn form__btn--next"
+              >
+                {currentStep === 4 ? 'Confirm' : 'Next Step'}
+              </button>
+            </nav>
+          )}
         </section>
       </div>
     </main>

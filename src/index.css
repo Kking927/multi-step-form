@@ -22,9 +22,10 @@
         --fs-step: clamp(0.6875rem, 0.65rem + 0.15vw, 0.75rem);
         --fs-label: clamp(0.75rem, 0.7rem + 0.2vw, 0.875rem);
         --fs-desc: clamp(0.8125rem, 0.77rem + 0.2vw, 0.875rem);
-        --fs-base: clamp(0.875rem, 0.8rem + 0.3vw, 1rem);
+        --fs-btn: clamp(0.875rem, 0.8125rem + 0.25vw, 1rem);
+        --fs-base: 1rem;
         --fs-total: clamp(1.1rem, 1.02rem + 0.35vw, 1.25rem);
-        --fs-title: 1.75rem;
+        --fs-title: clamp(1.5rem, 1.32rem + 0.75vw, 2rem);
 
         /* Font Weights */
         --fw-regular: 400;
@@ -34,21 +35,24 @@
     /* Component-Specific Spacing */
     --tracking-wide: 0.05rem;
     --toggle-distance: 1.125rem;
-
+    --btn-distance: clamp(6.5rem, 4rem + 6vw, 8rem);
+    
     /* Spacing Scale */
-    --space-0-5: clamp(0.1rem,   0.08rem + 0.08vw,  0.125rem); /* ~2px -> 2px */
-    --space-1:   clamp(0.2rem,   0.18rem + 0.08vw,  0.25rem);  /* ~3px -> 4px */
-    --space-2:   clamp(0.4rem,   0.36rem + 0.17vw,  0.5rem);   /* ~6px -> 8px */
-    --space-3:   clamp(0.6rem,   0.54rem + 0.25vw,  0.75rem);  /* ~10px -> 12px */
-    --space-4:   clamp(0.75rem,  0.67rem + 0.34vw,  1rem);     /* ~12px -> 16px */
-    --space-5:   clamp(0.95rem,  0.85rem + 0.42vw,  1.25rem);  /* ~15px -> 20px */
-    --space-6:   clamp(1.15rem,  1.03rem + 0.51vw,  1.5rem);   /* ~18px -> 24px */
-    --space-8:   clamp(1.5rem,   1.34rem + 0.68vw,  2rem);     /* ~24px -> 32px */
-    --space-10:  clamp(1.85rem,  1.65rem + 0.85vw,  2.5rem);   /* ~30px -> 40px */
-    --space-12:  clamp(2.2rem,   1.96rem + 1.02vw,  3rem);     /* ~35px -> 48px */
-    --space-14:  clamp(2.55rem,  2.27rem + 1.19vw,  3.5rem);   /* ~41px -> 56px */
-    --space-16:  clamp(2.9rem,   2.59rem + 1.36vw,  4rem);     /* ~46px -> 64px */
-    --space-20:  clamp(3.6rem,   3.23rem + 1.70vw,  5rem);     /* ~58px -> 80px */
+    --space-0-5: clamp(0.1rem, 0.08rem + 0.08vw, 0.125rem); /* ~2px -> 2px */
+    --space-1: clamp(0.2rem, 0.18rem + 0.08vw, 0.25rem); /* ~3px -> 4px */
+    --space-2: clamp(0.4rem, 0.36rem + 0.17vw, 0.5rem); /* ~6px -> 8px */
+    --space-3: clamp(0.6rem, 0.54rem + 0.25vw, 0.75rem); /* ~10px -> 12px */
+    --space-4: clamp(0.75rem, 0.67rem + 0.34vw, 1rem); /* ~12px -> 16px */
+    --space-5: clamp(0.95rem, 0.85rem + 0.42vw, 1.25rem); /* ~15px -> 20px */
+    --space-6: clamp(1.15rem, 1.03rem + 0.51vw, 1.5rem); /* ~18px -> 24px */
+    --space-7: clamp(1.325rem, 1.185rem + 0.6vw, 1.75rem); /* ~21px -> 28px */
+    --space-8: clamp(1.5rem, 1.34rem + 0.68vw, 2rem); /* ~24px -> 32px */
+    --space-10: clamp(1.85rem, 1.65rem + 0.85vw, 2.5rem); /* ~30px -> 40px */
+    --space-11: clamp(2.025rem, 1.805rem + 0.94vw, 2.75rem); /* ~32px -> 44px */
+    --space-12: clamp(2.2rem, 1.96rem + 1.02vw, 3rem); /* ~35px -> 48px */
+    --space-14: clamp(2.55rem, 2.27rem + 1.19vw, 3.5rem); /* ~41px -> 56px */
+    --space-16: clamp(2.9rem, 2.59rem + 1.36vw, 4rem); /* ~46px -> 64px */
+    --space-20: clamp(3.6rem, 3.23rem + 1.70vw, 5rem); /* ~58px -> 80px */
 
      /* Border Radii */
     --radius-sm: 0.25rem; /* 4px - for inputs / small badges */
@@ -60,9 +64,9 @@
     --radius-circle: 50%; /* For circular elements */
 
     /* Box Shadows */
-    --shadow-card:      0 25px 25px -20px rgba(0, 0, 0, 0.05); /* For smaller form card */
+    --shadow-card: 0 25px 25px -20px rgba(0, 0, 0, 0.05); /* For smaller form card */
     --shadow-container: 0 25px 50px -12px rgba(0, 0, 0, 0.15); /* For large desktop wrapper */
-    --shadow-nav:       0 -4px 10px rgba(0, 0, 0, 0.05);      /* For fixed footer */
+    --shadow-nav: 0 -4px 10px rgba(0, 0, 0, 0.05); /* For fixed footer */
 }
 
 html,
